@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "laptop_price_tracker"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "beautifulsoup4",
+    "pandas",
+    "numpy",
+    "requests",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
