@@ -1,11 +1,13 @@
 import numpy as np
 import pandas as pd
-from sklearn.model_selection import train_test_split
 import requests
 from bs4 import BeautifulSoup
 import re
 from pathlib import Path
 from laptop_price_tracker.helpers import *
+
+data_dir = Path(__file__).resolve().parent.parent / "data"
+data_dir.mkdir(parents=True, exist_ok=True)
 
 # Gather page links for all laptops
 
@@ -86,6 +88,9 @@ def cleanup_data(item_data, item_link):
     return clean_item_data
 
 
+current_models = pd.read_csv(data_dir / "models.csv")
+current_ids = set(current_models["id"].dropna())
+
 # Gather data for all laptop
 item_data_list = []
 
@@ -123,16 +128,22 @@ for idx, item_link in enumerate(item_page_links):
                 value = tr.select_one(".value").text
                 item_data[name] = value
 
-        item_data_list.append(cleanup_data(item_data, item_link))
+        clean_item_data = cleanup_data(item_data, item_link)
+        item_data_list.append(clean_item_data)
+
+        if clean_item_data["id"] not in current_ids:
+            model_data = {
+                k: v for k, v in clean_item_data.items() if k in current_models.columns
+            }
+            current_models.loc[len(current_models)] = model_data
 
     except Exception as e:
         print("Error gathering item data", e)
 
+current_models.to_csv(data_dir / "models.csv", index=False)
 
 # Save Data
 data_df = pd.DataFrame(item_data_list)
+data_df = data_df.replace(r"^\s*$", np.nan, regex=True).fillna("unknown")
 
-output_dir = Path(__file__).resolve().parent.parent / "data"
-output_dir.mkdir(parents=True, exist_ok=True)
-
-data_df.to_csv(output_dir / "startech.csv", index=False)
+data_df.to_csv(data_dir / "retailers/startech.csv", index=False)

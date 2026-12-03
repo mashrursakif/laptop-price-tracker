@@ -86,34 +86,41 @@ def cleanup_cpu(text):
         if word.lower() not in remove_cpu_words:
             clean_cpu_text += f"{word} "
 
-    return re.split(r"[(,.]", clean_cpu_text)[0].strip()
+    cpu_name = re.split(r"[(,.]", clean_cpu_text)[0].strip()
+
+    return re.sub(r"[®™]", "", cpu_name)
 
 
-def cleanup_ram(text):
-    ram_stripped = re.sub(r"\(.*?\)", "", text).strip()
-    ram_amount = re.sub(r"\D", "", ram_stripped)
+def parse_memory(text):
+    memory_stripped = re.sub(r"\(.*?\)", "", text).strip()
+    memory_amount = re.sub(r"\D", "", memory_stripped)
 
     for sym in ["*", "x", "+"]:
 
-        sym_idx = ram_stripped.find(sym)
+        sym_idx = memory_stripped.find(sym)
         if sym_idx == -1:
             continue
 
-        num1 = int(re.sub(r"\D", "", ram_stripped[:sym_idx]))
-        num2 = int(re.sub(r"\D", "", ram_stripped[sym_idx + 1 :]))
+        num1 = int(re.sub(r"\D", "", memory_stripped[:sym_idx]))
+        num2 = int(re.sub(r"\D", "", memory_stripped[sym_idx + 1 :]))
 
         if sym == "*" or sym == "x":
-            ram_amount = num1 * num2
+            memory_amount = num1 * num2
         elif sym == "+":
-            ram_amount = num1 + num2
+            memory_amount = num1 + num2
         else:
-            ram_amount = num1
+            memory_amount = num1
 
-    return str(ram_amount) + "GB"
+    return memory_amount
+
+
+def cleanup_ram(text):
+    return parse_memory(text) + "GB"
 
 
 def cleanup_storage(text):
-    storage = re.sub(r"[^0-9.]", "", text)
+    storage = parse_memory(text)
+    # storage = re.sub(r"[^0-9.]", "", text)
     if "tb" in text.lower():
         return storage + "TB"
     elif "mb" in text.lower():
@@ -160,7 +167,7 @@ def cleanup_gpu(text):
     if not kw_found:
         gpu_name = clean_gpu_text
 
-    return gpu_name.strip()
+    return re.sub(r"[®™]", "", gpu_name.strip())
 
 
 def cleanup_gpu_memory(text):
