@@ -116,7 +116,7 @@ for idx, item_link in enumerate(item_page_links):
         if desc_container:
             for li in desc_container.select("li"):
                 if "Model:" in li.text:
-                    item_data["Model"] = extract_model_from_text(li.text[6:].strip())
+                    item_data["Model"] = li.text[6:].strip()
                     break
                 else:
                     item_data["Model"] = "unknown"

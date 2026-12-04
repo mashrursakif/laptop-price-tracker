@@ -6,7 +6,6 @@ data_dir = Path(__file__).resolve().parent.parent / "data"
 data_dir.mkdir(parents=True, exist_ok=True)
 
 # Update current stock
-
 current_stock = pd.DataFrame(
     columns=["id", "retailer_name", "retailer_link", "price", "updated_at"]
 )

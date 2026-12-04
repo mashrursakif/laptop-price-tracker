@@ -73,7 +73,7 @@ def cleanup_model_name(text):
         if word.lower() not in remove_model_words:
             model_name += f"{word} "
 
-    return model_name.strip()
+    return extract_model_from_text(model_name.strip())
 
 
 def cleanup_cpu(text):
@@ -115,11 +115,11 @@ def parse_memory(text):
 
 
 def cleanup_ram(text):
-    return parse_memory(text) + "GB"
+    return str(parse_memory(text)) + "GB"
 
 
 def cleanup_storage(text):
-    storage = parse_memory(text)
+    storage = str(parse_memory(text))
     # storage = re.sub(r"[^0-9.]", "", text)
     if "tb" in text.lower():
         return storage + "TB"

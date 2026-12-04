@@ -578,3 +578,217 @@ ff725722bcdfbc27dd0d1d4246d8c4a9fff496dedd215ba419e03486849b8b07,IdeaPad Pro 5 1
 7adc42d3688befc034540b35cfae64b68054bd31ca2c0cf2ed88cdb2a7246903,Predator Helios 16 PH16-72-93G9,Intel Core i9-14900HX,32GB,1TB,RTX 4080,12GB,16inch,QHD,240hz,90wh
 a7f3dc4cfd338d39979ce217f1cbcd7ca005eaa0861611b3a5680562d134e731,Yoga 7i 2-in-1 14IML9,Intel Core Ultra 7 155H,16GB,1TB,Arc,unknown,14.0inch,FHD,60hz,71wh
 ab794ea578a187e0e214a12482b12e15f77449f0f2b83a1552238273849e7276,PRELUDE N41 PRO,Intel Celeron N4120,8GB,1256.22280.222801.512GB,unknown,unknown,14inch,FHD,unknown,36wh
+a6c7786eb6f294a7bca9d2c1473c5a98b76acc1674db4479da2ec05ee9aa684e,GemiBook XPro,Intel Celeron N100,8GB,256GB,UHD,unknown,14.1inch,FHD,unknown,unknown
+8398af70e72f85362ae8165efa80b95990372e9427ebafeebf34d4758da42d34,CoreBook i3,Intel Core i3-10100y,8GB,256GB,UHD 615,unknown,14inch,FHD,unknown,38.5wh
+583b6226fc6201a08097904abe08b13069957f2593c6b387893c575736813cdd,GemiBook XPro,Intel Celeron N150,8GB,256GB,UHD,unknown,14.1inch,FHD,unknown,unknown
+e09856c19cb93be6c1b15aa9bacf86b0085a44118c3b3ff3354dc082035ad998,IdeaPad 1,Intel Celeron N4500,8GB,256GB,Integrated Intel,unknown,15.6inch,FHD,unknown,42wh
+ec9db069aa2c9a578768b269b342194730b128b547cddba6d3fcc1379f79a2a5,Lenovo IdeaPad Slim 3,Intel N100,8GB,256GB,unknown,unknown,15.6inch,unknown,unknown,unknown
+4aa78d1652a449993d97dc395ee0bc86fc658a9a32342f576027e9516dbff76e,Vostro,Intel Core i3-1305U,8GB,512GB,UHD,unknown,15.6inch,FHD,unknown,41wh
+9f1652bf22589b0e200e5f81028f5364d280828c37d9e9aa557d71ebc61dfd9d,V14 Gen 4,Intel Core i3-1315U,8GB,512GB,UHD,unknown,14inch,FHD,60hz,38wh
+a6d08a9c10d399b33beaaa1ed51b209c48de866ecda311a6c8bdeb9d7547de86,Flairedge,Intel Core i5-1335U,8GB,512GB,UHD,unknown,15.6inch,unknown,unknown,unknown
+d2c684a7d44eb67f24b9cba75244ac678e1407d0cf4320372bb7ce68531a9d9c,V15 Gen 4 Note PC,Intel Core i3-1315U,8GB,512GB,UHD,unknown,15.6inch,FHD,60hz,38wh
+6b29d637c3ed3d3f4feb46c093551f2705bc22bd49c0ca309cc695a55a97df6e,fc0197nia,7320U AMD Ryzen 3,8GB,unknown,Radeon Shared,unknown,15.6inch,FHD,unknown,41wh
+3e3acb539b94920b90bdbf7651e3bc8c688143cd576efc48ac52a9ac1f0503b3,15-fc0165nia,AMD Ryzen 3 7320U,8GB,512GB,Radeon 610M,unknown,15.6inch,FHD,unknown,unknown
+a80debc8147e8b895d92b168c3421251565d895f503483df7851372c876ab026,15-fd0130wm,Intel Core i3-N305,8GB,256GB,UHD,unknown,15.6inch,FHD,60hz,unknown
+c705f91dbffe6577bc01bb50263ca19ec3ccde5badc686bc8b63c0ddf71895c5,Latitude,Intel Core i3-1215U,8GB,512GB,UHD,unknown,15.6inch,FHD,60hz,41wh
+56ffbe0518baf5e3535f1b558a2505c967073ea50dd0ab6fdbf8797b52c4127d,IdeaPad Slim 3,Intel Core i3-1315U,8GB,512GB,UHD,unknown,15.6inch,FHD,unknown,47wh
+319e810854bb963202ce0037d1f7493779d2f71e5acce090861b5aeb38c37282,Vivobook Go 15,Intel N150,8GB,256GB,UHD,unknown,14inch,FHD,60hz,42wh
+319e810854bb963202ce0037d1f7493779d2f71e5acce090861b5aeb38c37282,Vivobook Go 15,Intel N150,8GB,256GB,UHD,unknown,14inch,FHD,60hz,42wh
+319e810854bb963202ce0037d1f7493779d2f71e5acce090861b5aeb38c37282,Vivobook Go 15,Intel N150,8GB,256GB,UHD,unknown,14inch,FHD,60hz,42wh
+ebadfa2fcfc671896b5542bb170e65a35c0cee650105a0ace4f2a1932f69434c,E1504TA,Intel N150,8GB,256GB,UHD,unknown,15.6inch,FHD,60hz,42wh
+ebadfa2fcfc671896b5542bb170e65a35c0cee650105a0ace4f2a1932f69434c,E1504TA,Intel N150,8GB,256GB,UHD,unknown,15.6inch,FHD,60hz,42wh
+115d806ccfabcc11c1d281c358be6bb6d96f70aa2e0f1ca48d54404d1c8ffb7a,15-FD0054NR,Intel Core i5-1334U,8GB,256GB,Iris Xe,unknown,15.6inch,FHD,unknown,41wh
+6a60d1d2da4315029e238d967bc36fd52ec1b10bedb1555fc71434f628f1fb68,fc0196nia,AMD Ryzen 5 7520U,8GB,512GB,Radeon,unknown,15.6inch,FHD,unknown,41wh
+ae447519c83b0ff51c1d40c54048b57758c6e7a913e7e3b20d8029c3e0edc489,15IRU7,Intel 1335U,8GB,unknown,UHD,unknown,15.6inch,FHD,unknown,42wh
+4eeff0b3e57a900476e93aa2015331598223c775683c563382075889efa8c231,IdeaPad Slim 3,Intel Core i5-13420H,8GB,512GB,UHD,unknown,15.6inch,FHD,unknown,47wh
+e5d00c5609fa86ff44788915513f42f721f80f08110f4b0c67865d1e7b76386d,IdeaPad Slim 3,AMD Ryzen 5 5625U,8GB,512GB,Radeon,unknown,15.6inch,FHD,unknown,47wh
+157ab2b14501ddb824f76037638bccc3fe3ae2ffd67219907a2f79fbcc492be0,Vivobook 15,Intel Core 5 120U,81216GB,512GB,UHD,unknown,16inch,FHD,unknown,42wh
+c8a7bc2deb7f57d4272e385fa723c6146345696dc8e200929f80181d52c83ddb,15,Intel Core Series 1 120U,8GB,512GB,,unknown,15.6inch,FHD,unknown,41wh
+504d59cc2233333d072f343ae5e80af2d10c8e14877685deb0d859a6493da4c0,AI,Intel Core Ultra 5 225U,8GB,512GB,Integrated,unknown,15.6inch,FHD,unknown,41wh
+4eeff0b3e57a900476e93aa2015331598223c775683c563382075889efa8c231,IdeaPad Slim 3,Intel Core i5-13420H,8GB,512GB,UHD,unknown,15.6inch,FHD,unknown,47wh
+e7671a94cdbedb98204f5d55da22b6bdf582d8ff90be2c3f6bcec98f17900c98,IdeaPad Slim 3,Intel Core i5-12450H,8GB,512GB,UHD,unknown,15.6inch,FHD,unknown,47wh
+19676298c87d00e258449cab810c7c75c91f7aaee4fadc8b215ab8f2ab7c26ae,15,Intel Core i5-1334U,8GB,512GB,UHD,unknown,15.6inch,FHD,120hz,41wh
+7b2e7bf8572ebe281eab93d7aa231eb0644000525df39807f282c6245f273d96,IdeaPad Slim 3,Intel Core i5-13420H,8854800GB,512GB,UHD,unknown,15.3inch,FHD,unknown,50wh
+cf61531349efc9611215cef4e728824073d8e9af8a32a2959977161e753b07cf,AI,Intel Core Ultra 5,8GB,512GB,,unknown,15.6inch,FHD,unknown,41wh
+e6ac6755efe42767c7be1986d84b3067d739e0e83ed8663eca78a16d1b104cf7,A1504VA,Intel CORE 3 100U,8GB,256GB,,unknown,15.6inch,FHD,60hz,42wh
+ed65f41e8c748af0dd5ee91b5f08bdde5ae738fd96d284a42536e6b4dc9370b0,IdeaPad Slim 3,Intel Core 5 320H,8GB,512GB,Integrated,unknown,15.3inch,FHD,60hz,50wh
+678ea544c2a7f5fe1f816c6195f8712fdf2e2ce0c14e5c5edb46fee07386ce4e,15,Intel Core Ultra 5 125H,8GB,512GB,Arc,unknown,15.6inch,FHD,unknown,41wh
+e9eda7c4750c59285c86ae64742eb94fb9625163e4795e0285b8459f42fff54a,V14 G4 IRU,Intel Core i5-1335U,8GB,512GB,UHD,unknown,14inch,FHD,60hz,38wh
+aa8e7593c1a60076a10a5542d6d3e984c06293f918e472b2d9af429fa767d088,Notebook,AMD Ryzen 5-7535U,16GB,512GB,Radeon,unknown,15.6inch,FHD,unknown,41wh
+b9231a5b31796efeb1794d9acdc3dc9cee17adc7c84acde1c1b207161a4fd226,15-FD1311TU,Intel Core Ultra 5 125H,8GB,512GB,Arc,unknown,15.6inch,FHD,unknown,41wh
+4846ab72a17e5b22e931b7d16a065f5840f169be5f2da5581061735e4ba00193,IdeaPad Slim 3,AMD Ryzen 5 5625U,16GB,unknown,Radeon,unknown,15.6inch,FHD,unknown,47wh
+d4d44e9084d594af2f766949c73d150a92847b772a39489832e7fa4b8d3227f3,V15 G5,Intel Core i5 13420H,16GB,512GB,UHD,unknown,15.6inch,FHD,unknown,unknown
+47963724755f4db29e454ba463dd3d86f476a295c4a1fdb2d54fd251fadd869a,Latitude,Intel Core i5-1235U,8GB,512GB,Iris Xe,unknown,unknown,FHD,60hz,42wh
+4accad8346ddb0bba700d4d7d386eb3cd15e8a8397bb39c1d3742e1d070bae03,V14 Gen 5,Intel Core i5-13420H,8GB,512222424GB,UHD,unknown,14inch,FHD,unknown,47wh
+ca392d899043c83665c56a7c0f4ed01b9736728f3b40c2a3209c7404a83e15d3,Inspiron 14,Intel Core 5 120U,16GB,512GB,Iris Xe,unknown,14inch,FHD,60hz,54wh
+426813e6b875396e792f94ccfb74df81b88175fcec2e740195e345b9b5bd8e7b,V15 G4 ABP,AMD Ryzen 7 7730U,1643200GB,512GB,Integrated Radeon,unknown,15.6inch,FHD,unknown,unknown
+042a915adbff9a2f401c5d0a4ee5b074f4319bcacab24c1ededb0f157b69f54f,V15 G4 IRU,Intel Core i5 13420H,8GB,unknown,UHD,unknown,15.6inch,FHD,unknown,38wh
+ed7e33f6a14e831c3aab411f275e170ab0bb71c658d0eb359e12195e3849516d,IdeaPad Slim 3i,Intel Core i5-1135G7,8GB,512GB,MX350,2GB,15.6inch,FHD,unknown,45wh
+b8da8b934a11a455e285bff14830184a469132a884ee6c9ad588bcdd53bcf0a4,Latitude,Intel Core i5-1235U,8GB,512GB,unknown,unknown,15.6inch,FHD,60hz,42wh
+ea4defda2a3dfe666babae6d045414eb74fd50c5412541e50499997ff344c5c0,IdeaPad Slim 3,AMD Ryzen 7 5825U,16GB,512GB,Radeon,unknown,16.6inch,FHD,unknown,47wh
+a5a8171c14411f1d5f99f89727047313d6c1b1230cc70a66b0b03269ea437bdb,Inspiron 14,Intel Core i5,16GB,512GB,Iris Xe,unknown,14inch,FHD,unknown,41wh
+c7bb4090caa5caf0244b26c36e478ee33f95ba44064ad2e2618ed73baf5a594c,15-fd0892TU,Intel Core 5-120u,8GB,512GB,Iris X,unknown,15.6inch,FHD,unknown,41wh
+8774712e2ae31412f47cf11a2381c3fbf7e0f027475c3a0f6987348379d02380,IdeaPad Slim 3,AMD Ryzen 7 5825U,16GB,512GB,Radeon,unknown,15.6inch,FHD,unknown,47wh
+81766bfcaf820eb855c9010eb05a6da7b1a394db49ad746a27c5824abd503d3e,ThinkPad E14 Gen 5,Intel Core i5-1335U,8GB,512GB,XE IRIS,unknown,14inch,FHD,unknown,47wh
+fa7b7423b8520c02ad6de170d65051ea40efa56b5ba3733fa1296749b8f492f1,IdeaPad Slim 3,Intel Core i5 13420H,16GB,512GB,UHD,unknown,14inch,FHD,60hz,60wh
+d776d1610a1cd772fed9f253df24e150b1beb35876189a13513a64776c01445f,MEGABOOK,Intel Core i5 13420H,16GB,512GB,Iris Xe,unknown,15.6inch,FHD,60hz,75wh
+4eee61fa1cfa4cc54c9e7ed72993cc1e4e21c2b19cf41593a30dd131e49cb504,IdeaPad Slim 3,AMD Ryzen 7 5825U,16GB,512GB,Radeon,unknown,14inch,FHD,unknown,47wh
+5fda6c75e217d430456f24b9a3425f99b8fa74eee100246b8cbd3155cfddb508,IdeaPad Slim 3,Intel Core i5 13420H,16GB,512GB,UHD,unknown,15.3inch,FHD,60hz,60wh
+6a3f4ed98085f20cba574d1d9bb739b1266cd35d3a95d94a81f4d8519f058357,VS 8GB,Intel Core i5-13420H,16GB,512GB,UHD,unknown,15.6inch,FHD,unknown,47wh
+ff1e99345e075d4a50d8f262474fce153e8970dce79a2c0b5aeb36bae7614459,IdeaPad 1,AMD Ryzen 3 7320U,unknown,unknown,unknown,unknown,unknown,unknown,60hz,42wh
+263add0411dcdb7028a56147edfc9d85408a341cfba19c6fe9733fac8fe3d5c7,IdeaPad Slim 3,AMD Ryzen 7 170,16GB,512GB,Integrated Radeon,unknown,15.3inch,FHD,unknown,50wh
+612bbe00aac7ad2e9ffa598b17a1ea40212781f04c0ddf6233078256b751afda,VivoBook Go 14,AMD Ryzen 5 40,16GB,512GB,Radeon 610M,unknown,14inch,FHD,60hz,42wh
+48741e9ccd594c9113a93eaa0fad3397d615e3587f644f55498c5b489a11732e,VivoBook Go 14,AMD Ryzen 5 40,16GB,512GB,Radeon 610M,unknown,unknown,FHD,60hz,42wh
+d12e9fda8b2dd12aace3266cc4185fc1a7f5b54fa39fe31601defb9d720db315,VivoBook Go 14,AMD Ryzen 5 40,16GB,512GB,Radeon 610M,unknown,15.6inch,FHD,60hz,42wh
+d12e9fda8b2dd12aace3266cc4185fc1a7f5b54fa39fe31601defb9d720db315,VivoBook Go 14,AMD Ryzen 5 40,16GB,512GB,Radeon 610M,unknown,15.6inch,FHD,60hz,42wh
+612bbe00aac7ad2e9ffa598b17a1ea40212781f04c0ddf6233078256b751afda,VivoBook Go 14,AMD Ryzen 5 40,16GB,512GB,Radeon 610M,unknown,14inch,FHD,60hz,42wh
+ce1845d729b20f66ae5d927cb0959e9794b2bd84376baf3d06ec2b742e3b74a7,IdeaPad Slim 5,AMD Ryzen AI 5 330,1296GB,512GB,Integrated Radeon,unknown,14inch,FHD,unknown,60wh
+44259a1830a0db1e474a602b4f352cee6c7e5d538b9b344065084493e19ce3ac,IdeaPad Slim 3,Intel Core i7-1355U,16GB,512GB,Iris Xe,unknown,15.6inch,FHD,unknown,47wh
+df0b58096571df7e39b263c26aacc7142109111f150200edf218a7260ffeded5,Lenovo,AMD Ryzen 5 40,16GB,512GB,Radeon 610M,unknown,15.6inch,FHD,unknown,47wh
+b1c31f6cb7912bd9a3354e197428e3a1f87b4746be68bbf09f4bf4241fd72f28,VivoBook 14,Qualcom Snapdragon X X1 26 100,16GB,1TB,Qualcomm Adreno,unknown,14inch,FHD,60hz,50wh
+c2f748f6c33a75f3b879df56c1de5c952b6216652855690b4641abb0e5fa81d4,Vivobook 14,Snapdragon X X1 26 100,16GB,1TB,Qualcomm Adreno,unknown,14inch,FHD,60hz,50wh
+5d1b714862b1babcbf4431f3e5d9f3141d77f67a54a10d3dd18e1deba690429c,LOQ,Intel i5-12450HX,12GB,512GB,RTX 2050,4GB,15.6inch,FHD,144hz,57wh
+d9aeb70d2c96e19f6c3563395d70d3504c5ee1bf5247e683a3af0513b051b810,IdeaPad Slim 3,Intel Core i7-13620H,16GB,512GB,UHD,unknown,14inch,FHD,unknown,50wh
+2083b0be85afd393cb492626985afc50623e30646f6d56e0699639f025fb4fe0,B3402FVA,Intel 120U,16GB,unknown,Iris Xe,unknown,14inch,FHD,unknown,50wh
+647365a2ddf9c5d6c7b5a50057efe2cdd3d3af6487dfd181231749834bb65376,Modern 15,Intel Core 7 150U,843200GB,1TB,unknown,unknown,15.6inch,FHD,60hz,46.8wh
+388f4c6fa27b1f9b5d4a91ec946abb65d4a2fcf2ba9a9131c02ce7bcd8b98351,ThinkPad E14 Gen 6,Intel Ultra 5 125H,8GB,512GB,Arc,unknown,14inch,FHD,60hz,unknown
+5a7100d05b7999b6f9b65936bf553b7be709f18290485bd8533426cbf707bb1e,15-fa2013dx,Intel Core i5 13420H,8GB,512GB,RTX 3050,6GB,15.6inch,FHD,unknown,52.5wh
+6ccf8f8d429ed9dce3b3948721d606fe7a091e2663882f3e38fb9285e8390e28,IdeaPad Slim 3,Intel Core i7-13620H,16GB,512GB,UHD,unknown,15.6inch,FHD,unknown,47wh
+0414fa0176df701e899057727d075253f48978ee78d813fd21d961f6fe0d4fef,LOQ,Intel Core i5-12450HX,16GB,512GB,RTX 2050,4GB,15.6inch,FHD,144hz,60wh
+16737bf77c9bd532072152b0e9039ee3a73ad830701cb742304575a56d65854e,IdeaPad Slim 5,Intel Core Ultra 5 125H,16GB,512GB,Arc,unknown,14inch,FHD,unknown,57wh
+4503e754b8b29eeb29767e3daeebb49c890da87ac04a569353ded052d5c540b6,IdeaPad Slim 3,Intel Core 7 240H,24GB,512GB,UHD,unknown,15.3inch,FHD,60hz,50wh
+466d51b229f4734104fd92e04aa34f4341c10f131bd79301d5dd9640c40708f0,IdeaPad Slim 5,Intel Core Ultra 5 135H,16GB,512GB,Arc,unknown,14inch,FHD,60hz,60wh
+875ae00c1648d9e65dca5bcb04a2c2a8a31d0b7e15acf5dbc061e72a3ab1a445,IdeaPad Slim 5,Qualcomm Snapdragon X Plus,16GB,512GB,Qualcomm Adreno,unknown,14inch,FHD,unknown,57wh
+fb30470fa23331b8075fb38d345c4f3024de7bd731dcf5c913a9547266838971,Inspiron 14,Intel Core 7-150U,16GB,512GB,unknown,unknown,14inch,FHD,unknown,54wh
+4108941274533aa5c2f6d58d21ae620061a7a7db4edae89f5c7df786961ce850,Pro 15 Essential,Intel Core i5 1334U,8GB,512GB,UHD,unknown,15.6inch,unknown,120hz,41wh
+3b650a24817b4a16f809574879eb18be89dd68630bb48f29f455fb1d68a4ca19,UX5401EA,Intel Core i5-1135G7,8GB,512GB,Iris Xe,unknown,14.0inch,QHD,90hz,63wh
+86d4b54564b73c4ab6e7817b3d0f8329ff7c1769ceab110ed6bad0a5f2c0fee5,ThinkPad E14 Gen 7,Intel Core Ultra 5 225U,8GB,512GB,,unknown,unknown,unknown,unknown,48wh
+4c374d4218b54120a602a22847bb0d225b3e4798a5bff9aba2c5b0487debb6eb,F1607CA,Intel Core Ultra 5 225H,16GB,1TB,Arc is,unknown,16.0inch,FHD,60hz,42wh
+ae1461b742c29ff5460ddb1d594c971bc21b62b9f3d6052ff71a670cfff2ab82,Lenovo IdeaPad Slim 5,AMD Ryzen 7 7735HS,16GB,unknown,unknown,unknown,13.3inch,FHD,unknown,54.7wh
+02c611df45d8d82e26516b6d1a704052d00cbab13a14c0d5ae6fcffaf24f4281,IdeaPad Slim 5,Intel Core 7 240H,1296GB,1TB,UHD,unknown,14inch,FHD,unknown,60wh
+d88aa544fc9515964471f53dcc6e2e1eaf67c1be7cfca8f470e94edd1d985b90,Vivobook 14,Intel Core Ultra 5 225H,16GB,1TB,Arc is,unknown,14.0inch,FHD,60hz,42wh
+dafcda803d9e0cebd506a03029f97413d511c0622ba71c2e4140fb5fa0f3b25a,Vivobook 16,Intel Core Ultra 5 225H,16GB,1TB,Arc is,unknown,16.0inch,FHD,60hz,42wh
+1d6a603abe8cacb5da3fc1f210fe9c53106fe5f15c97d30d7e02d0f87231c2da,VivoBook S14,Intel Core Ultra 5 225H,16GB,1TB,,unknown,14inch,FHD,60hz,70wh
+f5b11954e6445106671c0962756b7a1ee80c6218436560238aece5b77f53a2c8,LOQ,Intel Core i5-13450HX,12GB,512GB,RTX 3050,6GB,15.6inch,FHD,144hz,60wh
+96e2570f7fd03578f471ef70eaf78658f2d6bbc4badcda3b0097ee0e7a9d3423,Vivobook Pro 15,AMD Ryzen 5 5600H,16GB,512GB,RTX 3050,4GB,15.6inch,FHD,60hz,63wh
+0ac8abdecb81a6a35df91358c5be303b191a0f157e8b835885b6f1cdc7a2520d,M1407KA,AMD Ryzen AI 5 330,16GB,512GB,Radeon,unknown,14.0inch,FHD,60hz,42wh
+7c3a73783a3baab863664132f0a7d5598c58b7f43a875f1f39d8766a666e67a7,Cyborg 15,Intel Core i5-13420H,16GB,512GB,RTX 3050,4GB,15.6inch,FHD,144hz,53.5wh
+943d24efaccc52940da1242df5c38c3eb4aff3c416050a6a7de1b4be80553ec1,Vivobook S14,Intel Core 5 210H,16GB,unknown,unknown,unknown,14.0inch,FHD,60hz,70wh
+536ce003174986e4e5ddc839fff70c768204167e55306309aa68bd21dba907d2,LOQ Essential,AMD Ryzen 7 7735HS,16GB,512GB,RTX 3050,6GB,15.6inch,FHD,144hz,58wh
+af178ca1dc6c848ee3b45b784261e5deb3b68f63b2473d99e7d14100ed025cd3,Vivobook Pro 16X,AMD Ryzen 7 5800H,16GB,512GB,RTX 3050,4GB,16.0inch,UHD,unknown,96wh
+8695faf4a38187cf8e3eb0d68f2ef9fed0ce39a36c6c110e859fefb7126cc423,Yoga 7,Intel Core Ultra 7 155U,16GB,1TB,Arc,unknown,16inch,FHD,unknown,71wh
+8833ffbdc271fcc2b25f5ab09d841e3ece539570da0a6a449782b9826c8da3fc,FM0013DX,226V Intel Core Ultra 5,16GB,unknown,Arc 130V,unknown,14inch,QHD,unknown,59wh
+de46d4c7406ba570bfe0dc306c08852487e478b2716c08820059ca5d799893ed,LOQ,Intel i5-12450HX,16GB,512GB,RTX 4050,6GB,15.6inch,FHD,144hz,57wh
+e56c214b17886342abf79d6eae9632b9a8d1ea47fb6ac4709b9eeac9ec5d6edf,LOQ,Intel Core i7-12650HX,16GB,512GB,RTX 4050,6GB,15.6inch,FHD,144hz,60wh
+0d578c33fa05aa82cd2bff593c596ccb9366237abdcaa1c79278034a4592943f,Vivobook S14,Intel Core Ultra 5 225H,16GB,1TB,Arc is,unknown,14inch,FHD,60hz,70wh
+9e8442170f661e338283ce62edc67848c99b84035051bb754c51cd27fb4a031a,VivoBook S14,Intel Core 5 210H,16GB,1TB,,unknown,14inch,FHD,60hz,70wh
+0c60dc3b14a3d8b4ec3c729a052e2393a1fb567b4584d074ba110a5a86b6ee9c,LOQ,Intel i5-12450HX,16GB,512GB,RTX 3050,6GB,15.6inch,FHD,144hz,60wh
+07862dfda382b9285729a85bfdf9c24227067d8a7cb130ccbcc5fb40a1656548,ThinkPad E14 Gen 6,Intel Core Ultra 7 155H,16GB,512GB,Arc,unknown,14inch,FHD,60hz,57wh
+44151648eb619f27a7afecbd39809c6a87a8e149806213ef9e6f18bc72ef1e02,IdeaPad 5,Intel Core Ultra 5 225H,16GB,1TB,Integrated Arc,unknown,14inch,FHD,60hz,57wh
+1751ecdbc1e153138c9903b99e0d72a56aaccf388a6927f2347038604c19d295,IdeaPad Slim 5,Intel Core 5 240H,1296GB,1TB,UHD,unknown,14inch,FHD,unknown,60wh
+ea902bfccba573c244900e1f75bb466aec1614488b0ea26ac471b5f7e7384240,ProBook 440 G11,Intel Core Ultra 7 155U,16GB,512GB,Intel,unknown,14inch,FHD,unknown,56wh
+deb70c40456759aa79abf3fdda26bf2b4239e492014ebad4f3465fe2d0a2b738,Victus,Intel Core i5,16GB,unknown,RTX 4050,6GB,15.6inch,unknown,unknown,70wh
+cab89886134dfb2b272e807954d9db5260b8c873cf58826e62bfb4bad470e498,Yoga Slim 7,Intel Core Ultra 5 125H,16GB,1TB,Integrated Arc,unknown,14inch,FHD,60hz,65wh
+cab89886134dfb2b272e807954d9db5260b8c873cf58826e62bfb4bad470e498,Yoga Slim 7,Intel Core Ultra 5 125H,16GB,1TB,Integrated Arc,unknown,14inch,FHD,60hz,65wh
+25bf2d8e3e5feed33f963fcb4415fac4b598c72ea6083cdaf0118ef8260b2407,Yoga 7,Intel Core Ultra 5 125H,16GB,512GB,Integrated Arc,unknown,14inch,FHD,60hz,71wh
+106356c7c3fb2ccdef17bd6a46a9e3cfa62fee8090ad03e7c061b18d135f3d96,16-AS0023DX,Intel 256V,16GB,unknown,Arc 140V,unknown,16inch,QHD,unknown,68wh
+9f232d09247e1e25fc216bb8bf9c9c994a16ed6e7c15672b97b3b937dc33019c,LOQ,Intel Core i5-13450HX,16GB,512GB,RTX 4050,6GB,15.6inch,FHD,144hz,60wh
+16c5e1b0c574f0e63a45369460418ae742b6fbc86c32a6cfb72531cab1124aab,LOQ Essential,AMD Ryzen 7 170,16GB,512GB,"RTX 4050 6GB GDDR6, Boost Clock 1492MHz, TGP 65W, 142 AI TOPS",6GB,15.6inch,FHD,144hz,57.5wh
+53a2c18f3bd2d30d0f84561cc2474b92096c56e5afa3ea734eb993d19caf9a23,Latitude,Intel Core Ultra 7 155U,8GB,512GB,Integrated for,unknown,14inch,FHD,60hz,54wh
+5f32537d353fd931de7233ed0cb36075d0ac128458acdbf2c899496fcbc848a3,LOQ,AMD Ryzen 7 7435HS,16GB,512GB,NVIDIA RTX 3050,6GB,15.6inch,FHD,144hz,60wh
+376bc861af1cf72c83d884a1049426e1f3b076985f1c1551a0ba06de61669994,A16 CMH,Intel Core i7-13620H,16GB,512GB,RTX 4050,6GB,16inch,FHD,165hz,unknown
+80a6998c4bcffb40402fb734a8249efaaf7d21af8f58e548afdb92c466270be2,FB3093DX,AMD Ryzen 7 7445HS,16GB,512GB,RTX 4050,6GB,15.6inch,FHD,144hz,70wh
+8de14b8770730b2fff25bc405ca4d0b884f37b785b6e9f7c460f99d3f21151bf,Vivobook 16,Intel Core Ultra 5 225,16GB,512GB,,unknown,16inch,FHD,60hz,42wh
+7f4ed2c8abfbce5cec279d502f690cd054cbea9f6492262b69784832423612c1,A16,Intel Core i7-13620H,16GB,512GB,RTX 5050,8GB,16inch,FHD,165hz,unknown
+98515b7c56d24b8858967c188291c283a36119d613e31b2a9419f60b074c703b,A16 3TH,AMD Ryzen 7 260,16GB,512GB,RTX 5050,8GB,16inch,FHD,165hz,76wh
+e2bb46c71f9f864880df09f05bec0230271d9864f3ce50d681398145a98cf8e5,Gigabyte A16 CTH,Intel Core i7 13620H,16GB,unknown,unknown,8GB,16inch,FHD,unknown,unknown
+a61287b71870aee5fc73d9efd15c1135fced1ac9dcf57ed0d225946e717f9733,IdeaPad 5,AMD Ryzen AI 7 350,24GB,512GB,Integrated Radeon,unknown,14inch,FHD,60hz,57wh
+76158fa7b6aeaceff72fd2d6614ea4239086169059cb40f20b4747f9f0f1faef,Yoga 7,AMD Ryzen 7 8840HS,16GB,1TB,Integrated Radeon,unknown,14inch,FHD,60hz,71wh
+2f2809d517f215e03b7e85dd8f5b7785863e0dc77a0748ca31bb6fa5aa0246ac,OmniBook 5 Flip,Intel Core 7 150U,16GB,512GB,Iris Xe,unknown,14inch,QHD,60hz,68wh
+25d943743f7d713b17d61a30875caa07d0e1f277d5e480e40dbb71fd99990127,A16,AMD Ryzen 7 260,16GB,512GB,RTX 5050,8GB,16inch,FHD,165hz,76wh
+6416faa5c71e688183ad65535b5819eaf5680bdb7bbfecc0287e15e3f0a77826,IdeaPad 5,Intel Core Ultra 7 255H,16GB,1TB,Integrated Arc,unknown,14inch,FHD,60hz,57wh
+d29c78fc0751ecd2e864570773026c9dd2edd95f30eab2d1905762c761e843f5,LOQ,Intel Core i5-13450HX,16GB,512GB,NVIDIA RTX 5050,8GB,15.6inch,FHD,144hz,60wh
+25bf2d8e3e5feed33f963fcb4415fac4b598c72ea6083cdaf0118ef8260b2407,Yoga 7,Intel Core Ultra 5 125H,16GB,512GB,Integrated Arc,unknown,14inch,QHD,120hz,71wh
+e58c6ed312ec0dd36c204003379730ff27689939625b3e051e4156029b1f2d99,Yoga 7,Intel Core Ultra 5 125H,16GB,1TB,Integrated Arc,unknown,14inch,QHD,120hz,71wh
+d2be0e2b14e5aecdb34224377c4d7cb509f2f83eadf5db862f7fe74267caeef1,Yoga 7,Intel Core Ultra 7 155H,16GB,512GB,Integrated Arc,unknown,14inch,QHD,120hz,71wh
+0dca9490c1f0d36adc0738b909ec5ae89902f34c55ab6d1ccdd09f66275be9e8,Nitro,Intel Core i5 13420H,16GB,unknown,RTX 5050,8GB,15.6inch,FHD,unknown,unknown
+445180be442457054bec28013c8748368db743f5b583bc30068603e2e28660f8,Vivobook S 16,AMD Ryzen AI 5 340,16GB,512GB,Radeon,unknown,16.0inch,QHD,120hz,75wh
+445180be442457054bec28013c8748368db743f5b583bc30068603e2e28660f8,Vivobook S 16,AMD Ryzen AI 5 340,16GB,512GB,Radeon,unknown,16.0inch,QHD,120hz,75wh
+93e49314054c736bf17615cbe94f9d04a765c4eb8772b3e253fd94c4a3e10e46,LOQ,Intel Core i7-13650HX,16GB,512GB,RTX 4050,6GB,15.6inch,FHD,144hz,60wh
+e053dc2c1801056408751cb8f6c64805884c30d337c7c47db3e438dba480d2fc,Vivobook 16,AMD Ryzen AI 7 445,16GB,512GB,Radeon,unknown,16.0inch,FHD,60hz,42wh
+e053dc2c1801056408751cb8f6c64805884c30d337c7c47db3e438dba480d2fc,Vivobook 16,AMD Ryzen AI 7 445,16GB,512GB,Radeon,unknown,16.0inch,FHD,60hz,42wh
+98dbebbd6acb8b8daf7bc343123ba24e34da93526c8e0c93feed5fdcb0545a51,A16 3VH,AMD Ryzen 7 260,16GB,512GB,RTX 5060,87GB,14inch,FHD,165hz,76wh
+3908b78725ba6d2867266c6ba2ee04ad0f8d66978b587f6c9baf04c6e7855318,LOQ,AMD Ryzen 7 250,16GB,512GB,RTX 5050,8GB,15.6inch,FHD,144hz,60wh
+93e49314054c736bf17615cbe94f9d04a765c4eb8772b3e253fd94c4a3e10e46,LOQ,Intel Core i7-13650HX,16GB,512GB,RTX 4050,6GB,15.6inch,FHD,144hz,60wh
+e36663c8d9b947f92402a47fd532b1210b2f0854945abb2a71d62dbaefe1ab63,LOQ,Intel Core i7 13650HX,16GB,512GB,RTX 3050,6GB,15.6inch,FHD,144hz,60wh
+0cdfd1b5c35cc1084cdef8e54de2bca5e8b69490e7260fba2475e22cd4ee3eaf,LOQ,AMD Ryzen 5 220,1655600GB,512GB,"RTX 5050 GDDR7, Boost Clock 2662MHz, TGP 100W, 440 AI TOPS",8GB,15.6inch,FHD,144hz,60wh
+e5e583953db4692bd74dde0bd7ff5514ad5823e60ff4b1f1cc9c5b694fb16a5b,Yoga 7,AMD Ryzen AI 5 340,1656400GB,1TB,Radeon 840M,unknown,14inch,QHD,60hz,70wh
+2f0b8efece6a8bc9f575fef9114f50348cf7b70cb2efe670eaa24fe1051d94e1,IdeaPad Slim 5,AMD Ryzen AI 7 350,5152GB,512GB,Integrated Radeon,unknown,14inch,FHD,unknown,60wh
+5e0aea6555dbd0e6f79fa68ecf7ce01db22db36006fa0f8fdf8d66e8117a1c06,OmniBook X FlipNGAI,Intel Core Ultra 7 355,16GB,1TB,,unknown,14inch,QHD,120hz,unknown
+7276e985d14601d7c8ced8ebc7a23a76f936fa12842df1e7f2068c6fbfe72ab8,Vivobook S14,Intel Core Ultra 5 325,16GB,512GB,,unknown,14.0inch,FHD,60hz,70wh
+7276e985d14601d7c8ced8ebc7a23a76f936fa12842df1e7f2068c6fbfe72ab8,Vivobook S14,Intel Core Ultra 5 325,16GB,512GB,,unknown,14.0inch,FHD,60hz,70wh
+c226e765a3ddd37fc8e9f643124af914c2a147c6c77c8501cbe69425eb0deb4c,IdeaPad Pro 5,AMD Ryzen 7 8845HS,16GB,512GB,RTX 3050,6GB,16inch,QHD,120hz,84wh
+613c4eb1e0e17d2c814299ea25bfa02333754abf7af319eb1e89467912dcc460,ROG Strix G16,Intel Core i5-13450HX,164800GB,512GB,RTX 4050,6GB,16inch,FHD,165hz,90wh
+d056917c71f8f3033c97abd22f36093bab17942cd867a95c94f7bc078ccd7c1e,LOQ,AMD Ryzen 5 220,16GB,512GB,RTX 5050,8GB,15.6inch,FHD,144hz,60wh
+40e5c45c3851eb67a617e1b789223a924a88e0c3a2a82368a69a17051b137a2c,15AHP10,AMD Ryzen 7 250,16GB,20488896960GB,RTX 5050,8GB,15.6inch,FHD,144hz,60wh
+15ed1761388beb57f91fcc34d682398942a84827e5a3eaf258fb1dde285fd558,ThinkPad E14,Intel Core Ultra 7 255H,16GB,512GB,Arc 140T,unknown,14inch,FHD,60hz,57wh
+83ac3af47760798b028e85e3f3816a5f2b512d58c2ddef2048a0f6064a7f0ef1,Yoga Slim 7,Intel Core Ultra 5 228V,32GB,1TB,Arc 140V,unknown,14inch,FHD,60hz,70wh
+fe3a0e1d66d625bec07e5e3b664f4cfc80286c44801aa5a4ff37ce18309f7737,Yoga 7,AMD Ryzen AI 7 350,32GB,unknown,Radeon 840M,unknown,14inch,FHD,60hz,70wh
+c206e01a5f63c07d702106c3f649655cdb3b24273797c394dac0aacb63e8020a,IdeaPad Slim 5,AMD Ryzen 7 8845HS,3311200GB,1TB,Radeon 780M,unknown,16inch,QHD,unknown,60wh
+901cf843e07494cb13565542cbed23c2604a7c8ba296037eaa2457ab81a1e2dc,Gigabyte AERO X16 1TH,AMD Ryzen AI 7 350,16GB,unknown,unknown,8GB,16inch,QHD,unknown,unknown
+83e53d6cced1706bce845c645cec405699c2a73408770d7ae8ae0696e31860c7,Zenbook 14,Intel Core Ultra 5 225H,16GB,512GB,Arc,unknown,14inch,FHD,unknown,75wh
+83e53d6cced1706bce845c645cec405699c2a73408770d7ae8ae0696e31860c7,Zenbook 14,Intel Core Ultra 5 225H,16GB,512GB,Arc,unknown,14inch,FHD,unknown,75wh
+f9b6cdd1cf8af18fc31bbed196c7a3b640b1467cdd192e310116d3c88a410132,LOQ,AMD Ryzen 7 250,16GB,1TB,RTX 5050,8GB,15.6inch,FHD,144hz,60wh
+c67d58050a573229a2cf05c05d04a7241614071fde73c28752b3acd3474cdb44,Zenbook A14,Qualcom Snapdragon X Elite X1E 78 100,16GB,1TB,Qualcomm Adreno,unknown,14inch,FHD,60hz,70wh
+c67d58050a573229a2cf05c05d04a7241614071fde73c28752b3acd3474cdb44,Zenbook A14,Qualcom Snapdragon X Elite X1E 78 100,16GB,1TB,Qualcomm Adreno,unknown,14inch,FHD,60hz,70wh
+471d38e7b93eee29931f4f540abeeb0402d099fcf4973a3968ff979ef8c8e69f,IdeaPad Slim 5,AMD Ryzen AI 7 350,32GB,1TB,Integrated Radeon,unknown,16inch,QHD,120hz,60wh
+5d8047f1238a621fe0f1b83f802a6c7ee47553b464e8fa048d13b4a37866ec7c,A16,Intel Core i7 13620H,16GB,512GB,RTX 5070,8GB,16inch,FHD,165hz,76wh
+47c56ed4a0e4d9e6d22a479eb0da6432885ccc791908bf7bc29f0ebf09ddc70d,Katana 15 HX,Intel Core i7-14650HX,16GB,512GB,RTX 5050,8GB,15.6inch,QHD,165hz,75wh
+22b1ee92c6a53e397066000d52c5e0e367602c6d24ebb29a90623ce0c83763aa,Yoga Slim 7,Intel Core Ultra 7 258V,32GB,512GB,Arc 140V,unknown,14inch,FHD,60hz,70wh
+57083833e132541a9478e042a1ffe999b2c542a356d67a8253c3735c9198437c,ThinkPad L13 Gen 5,Intel Core Ultra 7 155U,unknown,unknown,unknown,unknown,unknown,unknown,unknown,46wh
+22b1ee92c6a53e397066000d52c5e0e367602c6d24ebb29a90623ce0c83763aa,Yoga Slim 7,Intel Core Ultra 7 258V,32GB,512GB,Arc 140V,unknown,14inch,FHD,60hz,70wh
+24db4a99917381fe9b0f260f159b8d084df2ebef4c90d7f5ed2a103193ef5da9,Yoga Slim 7,Intel Core Ultra 9 185H,32GB,1TB,Integrated Arc,unknown,14inch,FHD,60hz,65wh
+5a7638f406df8cf6d62c8cf7ff05f4cbd5cce5dfd7a22a6db11e959310b6ae50,Legion 5,Intel Core i7-14700HX,24GB,512GB,RTX 5050,8GB,15.1inch,QHD,165hz,80wh
+5a7638f406df8cf6d62c8cf7ff05f4cbd5cce5dfd7a22a6db11e959310b6ae50,Legion 5,Intel Core i7-14700HX,24GB,512GB,RTX 5050,8GB,15.1inch,QHD,165hz,80wh
+be5e13e84c79004f975f9178fb827cfb2a59014eb51c3324882d3678b5391dcb,90NR0KV1,AMD Ryzen 7 260,16GB,512GB,RTX 5060,8GB,16inch,FHD,144hz,unknown
+cea157786b146c2a51007c5272ae63c1d9b88c7889444e9badf7ad7965b955d9,Surface 7th Edition,Qualcomm Snapdragon X Elite,16GB,1TB,Qualcomm Adreno,unknown,13.8inch,FHD,120hz,54wh
+87d9f16577602d25c01c8d2bacf3199a37ecb6156b35f2b80cdb1a0b3170b241,Surface Pro,Qualcomm Snapdragon X Plus,16GB,512GB,Qualcomm Adreno,unknown,inch,QHD,120hz,unknown
+03d786493dc98dcfa1fc0868bcbd08d70ea807b045d4e8c232e56cbf4550a78d,Yoga Slim 7,Qualcomm Snapdragon X Elite X1E-78-100,16GB,512GB,Qualcomm Adreno,unknown,14.5inch,QHD,90hz,65wh
+8d1aaff551fd1dcf3bebec731ffe6abb5e616e5757f4ca421f45a377fb3e9a8f,MacBook Air M5,Apple M5 chip,16GB,512GB,10‑core Neural Accelerators Hardware-accelerated ray tracing,unknown,15.3inch,QHD,60hz,66.5wh
+8da0086207b4e6daadd6af39b65a99ff3c978c45786b9d5e17de79f7b67fd1a7,Zenbook 14,Intel Core Ultra 7 255H,16GB,512GB,Arc,unknown,14inch,FHD,unknown,75wh
+46e9a78da7ddec704e8260b5b35ec078a117ed3c957251c3c26e6a1b5ed398f5,MacBook Air M5,Apple M5 chip,16GB,1TB,10‑core Neural Accelerators Hardware-accelerated ray tracing,unknown,13.6inch,QHD,60hz,53.8wh
+011baa393871934541cf3ded3ad5ef9693ed62758fe61cdc7ae71cc4be261ec1,Surface 8,Qualcomm Snapdragon X2 Elite,16GB,512GB,Qualcomm Adreno,unknown,13.8inch,FHD,120hz,54wh
+977ec3fdb15db39c7c75c1346f805eba54a29c9b83e2967825ced3aea499e011,Zenbook A14,Snapdragon X2 Elite X2E88100,16GB,512GB,Qualcomm Adreno,unknown,14inch,FHD,60hz,70wh
+977ec3fdb15db39c7c75c1346f805eba54a29c9b83e2967825ced3aea499e011,Zenbook A14,Snapdragon X2 Elite X2E88100,16GB,512GB,Qualcomm Adreno,unknown,14inch,FHD,60hz,70wh
+c1bb738bd2a9684d21e6d9edeffb76dc301bc3f0e936df83206edc468f01ec2b,TUF F16,AMD Ryzen 7 260,16GB,512GB,RTX 5060,8GB,16inch,unknown,165hz,90wh
+bec8467872149583fce4a56f836f029eb9c9271af0dbcc5972885977c44fc84a,MacBook Air M5,Apple M5 chip,24GB,1TB,10‑core Neural Accelerators Hardware-accelerated ray tracing,unknown,13.6inch,QHD,60hz,53.8wh
+c494dd8986bbc91d51cb9678948d45527e1e0ac094e3600f563667d2ffe86c4a,MacBook Air M5,Apple M5 chip,16GB,1TB,10‑core Neural Accelerators Hardware-accelerated ray tracing,unknown,15.3inch,QHD,60hz,66.5wh
+1ebf28f15554b0ffe98e4717e7bd1399842661815d7b338f90f8d13d61b30ec2,TUF F16,Intel Core i7 14650HX,16GB,1TB,RTX 5050,8GB,16inch,FHD,144hz,70wh
+2496c5a6b4988d4fa8a468d17d5042cd967f6f864648eb285c60d49030272182,OMEN,Intel Core i7-14650HX,16GB,1TB,RTX 5050,8GB,16inch,QHD,60hz,83wh
+134afefa3ed970bd29328d2f0ec83d1708e3e4639afaca62896ceffc0c86cf2e,Legion 5,Intel Core i7 14700HX,16GB,1TB,RTX 5060,8GB,unknown,QHD,unknown,80wh
+8a725c6ae36133c42c3fc64f3f80b40414bddfc006bd783a1012ea78dd3bc67e,MacBook Pro M5,Apple M5 chip,16GB,1TB,10-core Neural Accelerators Hardware-accelerated ray tracing,unknown,14.2inch,QHD,unknown,72.4wh
+035cbc96a870e802739dff769a0dbdb07037f2bd67a3d35d8de1070f0a989fab,Zenbook S 16,AMD Ryzen AI 7 445,16GB,512GB,Radeon,unknown,16inch,QHD,120hz,83wh
+e6887b1cbba91c734efc81723235abedafde67c79f56fadab6e4cf0563c184cd,Legion 5,Intel Core Ultra 9 275HX,32GB,1TB,RTX 5060 8GB GDDR7,8GB,16.0inch,QHD,240hz,80wh
+197a7a4174ff217b077b4397547118d4568d6df0a0bfec754e9d5d20ad6ba603,MacBook Pro M4 Pro,Apple M4 Pro chip,24GB,512GB,Apple 16-core (Hardware-accelerated ray tracing),unknown,14.2inch,QHD,unknown,unknown
+2bcf2e745bad1c6718a7f219e524379cc4d34ed945bfab1cd6ac25b902a4e7b5,TUF F16,Intel Core i7 14650HX,16GB,1TB,RTX 5060,8GB,16inch,FHD,144hz,70wh
+60b28f7fdeef62adfa6b82a0c243b4bfa06b7d04920ba71a38d975b5bc8a2bd8,TUF F16,Intel Core i7-14650HX,165600GB,1TB,RTX 5060,8GB,16inch,FHD,165hz,90wh
+682e636064bff8bc443c6d50ae5976e721e4a8c037f00d9909538432275308b9,Legion 5,Intel Core i9-14900HX,24GB,512GB,RTX 5070,8GB,15.1inch,QHD,165hz,80wh
+ef7594e71e9c38487cf47d7ca25f4f68a9050b49f9e0a2a228134b773a853707,Yoga Slim 9,Intel Core Ultra 7 258V,32GB,1TB,Arc 140V,unknown,14.5inch,UHD,120hz,65wh
+36c2b55f93b76bdd622572e03a3adebdc192e320fffb7a6121c8bfddf351c5d7,Surface Pro 10,Intel Core Ultra 7 165U,32GB,512GB,Iris Xe,unknown,13inch,QHD,unknown,48wh
+39236e30a36548623a7617d5cae426cdb2da9b5a66019ede706fa5ab0a2ded11,MacBook Pro M5,Apple M5 chip,24GB,1TB,10-core Neural Accelerators Hardware-accelerated ray tracing,unknown,14.2inch,QHD,unknown,72.4wh
+e661bfba79204c64b674423d5e9d601669d3f0355909304c4539196c5021e069,XPS 13 Plus,Intel Core i7-1360P,16GB,1TB,Iris Xe,unknown,13.4inch,QHD,60hz,55wh
+04757b4d810900d8497f8421a209ab09dba09af0aff14f4fcb65008f2172af45,MacBook Pro M6,Apple M6 chip,24GB,1TB,12-core,unknown,14.2inch,QHD,unknown,72.4wh
+86335218a3e9786de33fe594808a883bd940ad0745c53f4ca6967bbd1f0f1e34,ROG Strix G16,Intel Core Ultra 9 275HX,165600GB,1TB,RTX 5060,8GB,16inch,FHD,165hz,90wh
+6bcd90dd8a394013e254f9d251fa76049604e8326f624e64a4d557935cdb3944,Legion 5,Intel Core i9-14900HX,32GB,1TB,RTX 5070,8GB,15.1inch,QHD,165hz,80wh
+87466e38b707cfe92103ebb8d1c7652a08071b6d77a47d54395a0dddc91fc056,MacBook Pro M4 Pro,Apple M4 Pro chip,24GB,512GB,Apple 20-core (Hardware-accelerated ray tracing),unknown,16.2inch,QHD,unknown,100wh
+bd896e9ebeed0ee90a966740b0bd271446e02e2d2b066698feaed2f90298f716,Legion Pro 5,AMD Ryzen 7 8745HX,3310400GB,1TB,RTX 5060,8GB,16inch,QHD,165hz,80wh
+550412b5f2edc910af71f973f001390dc4f0b6303373e49a6057369636e8c160,TUF F16,Intel Core i7-14650HX,32GB,1TB,RTX 5070,8GB,16inch,FHD,165hz,90wh
+c34cb77619b763ad1481a984c2b521f34dd6d65f3e327a3f9fdd960f523a1baa,Stealth 16 AI,Core Ultra 9 285H with Intel AI Boost,32GB,1TB,RTX 5070,8GB,16inch,QHD,240hz,unknown
+be2c2ecbaeb9fac26e9cefe3fa3be43b049cc103f7ec7569667f04af9526c1c9,Yoga Book 9,Intel Core Ultra 7 155U,16GB,1TB,Integrated Arc,unknown,213.3inch,QHD,60hz,80wh
+87182f569d8159c42cd1b9598e08bafd054c5283367a93acd24ff4d00542c65b,Legion 9,Intel Core i9-14900HX,64GB,2TB,RTX 4080,12GB,16inch,QHD,165hz,99.9wh
+7fbe110d652e48cf940d0065a3042b8c4872fa1c0f2c3c5cffe6d1d64224f99a,MacBook Pro M5 Pro,Apple M5 Pro chip,24GB,1TB,16-core Neural Accelerators Hardware-accelerated ray tracing,unknown,16.2inch,QHD,unknown,100wh
+83f1a1ff2ca8ecb018210b299a787833c90d05d1fab7f1c2e5b98312a46c7f50,Legion Pro 5,Intel Core Ultra 9 275HX,32GB,2TB,RTX 5070,12GB,16.0inch,QHD,165hz,80wh
+3e5f68c9ca3e3faeb27f258ca858c7e197b988a554b386f7e1d85dcb7321433e,MacBook Pro M4 Max,Apple M4 Max chip,48GB,1TB,Apple 40-core (Hardware-accelerated ray tracing),unknown,16.2inch,QHD,unknown,100wh
+48e18f0eecc1649965fdcd32936151626305f86c0583dac993634e45504c326c,ROG Strix SCAR 16,Intel Core Ultra 9 275HX,32GB,2TB,RTX 5080,16GB,16inch,QHD,240hz,90wh
+79fee95b1a594a7c334813eff26124051b8049ff8d3984a1cf9737a8a3536934,Legion Pro 7,Intel Core Ultra 9 275HX,64GB,1TB,RTX 5080,16GB,16.0inch,QHD,240hz,80wh
+ed4259c861c3b2646a23159d531eb9fcd85e7e725bc5e6ea239f0f7df970d574,MacBook Pro M5 Pro,Apple M5 Pro chip,64GB,1TB,16-core Neural Accelerators Hardware-accelerated ray tracing,unknown,16.2inch,QHD,unknown,100wh
