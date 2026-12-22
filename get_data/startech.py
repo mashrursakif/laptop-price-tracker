@@ -54,40 +54,6 @@ startech_properties_map = {
 }
 
 
-def cleanup_data(item_data, item_link):
-    clean_item_data = {}
-
-    # Model
-    clean_item_data["model"] = cleanup_model_name(item_data["Model"])
-
-    # Retail Info
-    clean_item_data["retailer_link"] = item_link
-
-    clean_item_data["price"] = re.sub(r"\D", "", item_data["Price"]) + "tk"
-
-    # CPU
-    if "Processor Brand" in item_data:
-        item_data["Processor"] = (
-            item_data["Processor Brand"] + " " + item_data["Processor Model"]
-        )
-    else:
-        item_data["Processor"] = item_data["Processor Model"]
-
-    # Clean up properties
-    for k in startech_properties_map.keys():
-        if startech_properties_map[k] in item_data:
-            clean_item_data[k] = cleanup_functions_map[k](
-                item_data[startech_properties_map[k]]
-            )
-        else:
-            clean_item_data[k] = "unknown"
-
-    # Create hash ID
-    clean_item_data["id"] = create_hash(clean_item_data)
-
-    return clean_item_data
-
-
 current_models = pd.read_csv(data_dir / "models.csv")
 current_ids = set(current_models["id"].dropna())
 
@@ -112,6 +78,9 @@ for idx, item_link in enumerate(item_page_links):
             else:
                 item_data["Price"] = "unknown"
 
+        image_tag = item_soup.select_one(".main-img")
+        item_data["image_link"] = image_tag.get("src")
+
         desc_container = item_soup.select_one(".short-description")
         if desc_container:
             for li in desc_container.select("li"):
@@ -128,7 +97,7 @@ for idx, item_link in enumerate(item_page_links):
                 value = tr.select_one(".value").text
                 item_data[name] = value
 
-        clean_item_data = cleanup_data(item_data, item_link)
+        clean_item_data = cleanup_data(item_data, item_link, startech_properties_map)
         item_data_list.append(clean_item_data)
 
         if clean_item_data["id"] not in current_ids:
