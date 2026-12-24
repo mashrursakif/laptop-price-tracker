@@ -40,31 +40,6 @@ while True:
     except Exception as e:
         print("Error gathering laptop list", e)
 
-# item_data = {}
-
-# item_res = requests.get(item_page_links[361])
-# item_soup = BeautifulSoup(item_res.text, "html.parser")
-
-# price_tag = item_soup.select_one("#product .payment-card__amount")
-# if price_tag and price_tag.text:
-#     item_data["Price"] = price_tag.text
-# else:
-#     item_data["Price"] = "unknown"
-
-# for tr in item_soup.select("tr"):
-#     tds = tr.select("td")
-#     if len(tds) == 2:
-#         k = tds[0].getText(strip=True)
-#         v = tds[1].getText(strip=True)
-
-#         item_data[k] = v
-
-# item_data_list.append(cleanup_data(item_data))
-# clean_item_data = cleanup_data(item_data, item_page_links[50])
-
-# except Exception as e:
-# print("Error gathering item data", e)
-
 skyland_properties_map = {
     "cpu": "Processor",
     "ram": "RAM",
@@ -102,12 +77,25 @@ for idx, item_link in enumerate(item_page_links):
         image_tag = item_soup.select_one("#main-image")
         item_data["image_link"] = image_tag.get("src")
 
-        model_label = item_soup.find("span", string=re.compile(r"^\s*Model\s*:\s*$"))
-        if model_label and model_label.find_next_sibling():
+        item_data["Brand"] = "unknown"
+        brand_label = item_soup.find(
+            "span", string=re.compile(r"^\s*brand\s*:\s*$", flags=re.IGNORECASE)
+        )
+        if brand_label:
+            brand_tag = brand_label.find_next_sibling()
+            if brand_tag:
+                item_data["Brand"] = brand_tag.text.strip().lower()
+
+        item_data["Model"] = "unknown"
+        model_label = item_soup.find(
+            "span", string=re.compile(r"^\s*model\s*:\s*$", flags=re.IGNORECASE)
+        )
+        if model_label:
             model_tag = model_label.find_next_sibling()
-            item_data["Model"] = extract_model_from_text(model_tag.text.strip())
-        else:
-            item_data["Model"] = "unknown"
+            if model_tag:
+                item_data["Model"] = extract_model_from_text(
+                    model_tag.text.strip()
+                ).lower()
 
         for tr in item_soup.select("tr"):
             tds = tr.select("td")

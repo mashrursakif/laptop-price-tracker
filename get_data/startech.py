@@ -81,14 +81,19 @@ for idx, item_link in enumerate(item_page_links):
         image_tag = item_soup.select_one(".main-img")
         item_data["image_link"] = image_tag.get("src")
 
+        brand_tag = item_soup.select_one(".product-brand")
+        if brand_tag:
+            item_data["Brand"] = brand_tag.text.strip().lower()
+        else:
+            item_data["Brand"] = "unknown"
+
         desc_container = item_soup.select_one(".short-description")
+        item_data["Model"] = "unknown"
         if desc_container:
             for li in desc_container.select("li"):
                 if "Model:" in li.text:
-                    item_data["Model"] = li.text[6:].strip()
+                    item_data["Model"] = li.text[6:].strip().lower()
                     break
-                else:
-                    item_data["Model"] = "unknown"
 
         for tr in item_soup.select("tr"):
             td_name = tr.select_one(".name")

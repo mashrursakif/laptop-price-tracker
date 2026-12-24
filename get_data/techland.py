@@ -115,12 +115,21 @@ with requests.Session() as session:
             image_tag = item_soup.select_one("#main-image")
             item_data["image_link"] = image_tag.get("src")
 
-            pattern = re.compile(r"model", flags=re.IGNORECASE)
+            brand_pattern = re.compile(r"brand", flags=re.IGNORECASE)
+            model_pattern = re.compile(r"model", flags=re.IGNORECASE)
+            brand_tag = None
             model_tag = None
             for span in item_soup.select(".pdp-meta-chip span"):
-                if span.get_text(strip=True) and pattern.search(span.get_text()):
+                if span.get_text(strip=True) and model_pattern.search(span.get_text()):
                     model_tag = span.find_next_sibling()
-                    break
+
+                if span.get_text(strip=True) and brand_pattern.search(span.get_text()):
+                    brand_tag = span.find_next_sibling()
+
+            if brand_tag:
+                item_data["Brand"] = brand_tag.text.strip().lower()
+            else:
+                item_data["Brand"] = "unknown"
 
             if model_tag:
                 item_data["Model"] = extract_model_from_text(model_tag.text.strip())

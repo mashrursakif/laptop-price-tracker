@@ -12,6 +12,7 @@ current_stock_cols = [
     "retailer_link",
     "price",
     "image_link",
+    "brand",
     "model",
     "cpu",
     "ram",
@@ -33,7 +34,17 @@ retailer_dir = Path(data_dir / "retailers")
 for csv in retailer_dir.glob("*.csv"):
     retailer_data = pd.read_csv(csv)
     retailer_data = retailer_data[
-        ["id", "retailer_link", "image_link", "model", "cpu", "ram", "storage", "price"]
+        [
+            "id",
+            "retailer_link",
+            "image_link",
+            "brand",
+            "model",
+            "cpu",
+            "ram",
+            "storage",
+            "price",
+        ]
     ]
     retailer_data["retailer_name"] = csv.stem
     retailer_data["updated_at"] = datetime.now().date()

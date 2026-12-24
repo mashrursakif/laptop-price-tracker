@@ -34,7 +34,7 @@ def extract_model_from_text(text):
     if model_name == "":
         return text
 
-    return model_name
+    return model_name.lower()
 
 
 def create_hash(item_data):
@@ -62,8 +62,9 @@ def create_hash(item_data):
 def cleanup_data(item_data, item_link, properties_map):
     clean_item_data = {}
 
-    # Model
+    # Brand and Model
     clean_item_data["model"] = cleanup_model_name(item_data["Model"])
+    clean_item_data["brand"] = item_data["Brand"]
 
     # Retail Info
     clean_item_data["retailer_link"] = item_link
