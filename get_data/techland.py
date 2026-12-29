@@ -35,6 +35,11 @@ def main():
                 "Accept-Language": "en-US,en;q=0.9",
                 "Referer": site_url,
                 "Connection": "keep-alive",
+                "Upgrade-Insecure-Requests": "1",
+                "Sec-Fetch-Dest": "document",
+                "Sec-Fetch-Mode": "navigate",
+                "Sec-Fetch-Site": "same-origin",
+                "Sec-Fetch-User": "?1",
             }
 
             # Get page links
