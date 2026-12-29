@@ -11,7 +11,7 @@ dependencies = [
     "pandas",
     "numpy",
     "requests",
-    "sklearn",
+    "scikit-learn",
 ]
 
 [tool.setuptools.packages.find]
