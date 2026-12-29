@@ -21,6 +21,7 @@ models = pd.DataFrame(
         "resolution",
         "refresh_rate",
         "battery_capacity",
+        "image_link",
     ]
 )
 

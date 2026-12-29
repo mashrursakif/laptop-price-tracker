@@ -7,164 +7,171 @@ from pathlib import Path
 
 from laptop_price_tracker.helpers import *
 
-data_dir = Path(__file__).resolve().parent.parent / "data"
-data_dir.mkdir(parents=True, exist_ok=True)
 
-print("gathering Techland data")
+def run():
+    print("gathering Techland data")
 
-item_page_links = []
+    data_dir = Path(__file__).resolve().parent.parent / "data"
+    data_dir.mkdir(parents=True, exist_ok=True)
 
-limit = 100
-page_count = 1
+    item_page_links = []
 
-while True:
-    with requests.Session() as session:
-        completed = False
+    limit = 100
+    page_count = 1
 
-        site_url = "https://www.techlandbd.com/"
-        laptop_list_url = f"https://www.techlandbd.com/shop-laptop-computer/brand-laptops?page={page_count}"
-        headers = {
-            "User-Agent": (
-                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-                "AppleWebKit/537.36 (KHTML, like Gecko) "
-                "Chrome/131.0.0.0 Safari/537.36"
-            ),
-            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
-            "Accept-Language": "en-US,en;q=0.9",
-            "Referer": site_url,
-            "Connection": "keep-alive",
-        }
+    while True:
+        with requests.Session() as session:
+            completed = False
 
-        # Get page links
-        try:
-            session.headers.update(headers)
-            session.get(site_url, timeout=15)
+            site_url = "https://www.techlandbd.com/"
+            laptop_list_url = f"https://www.techlandbd.com/shop-laptop-computer/brand-laptops?page={page_count}"
+            headers = {
+                "User-Agent": (
+                    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                    "AppleWebKit/537.36 (KHTML, like Gecko) "
+                    "Chrome/131.0.0.0 Safari/537.36"
+                ),
+                "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
+                "Accept-Language": "en-US,en;q=0.9",
+                "Referer": site_url,
+                "Connection": "keep-alive",
+            }
 
-            list_res = session.get(laptop_list_url, timeout=15)
-            list_soup = BeautifulSoup(list_res.text, "html.parser")
+            # Get page links
+            try:
+                session.headers.update(headers)
+                session.get(site_url, timeout=15)
 
-            print(f"Gathering page: {page_count}")
+                list_res = session.get(laptop_list_url, timeout=15)
+                list_soup = BeautifulSoup(list_res.text, "html.parser")
 
-            items = list_soup.select("#product-container > div")
-            if len(items) > 0:
-                for item in items:
-                    status_tag = item.find(
-                        "span", string=["Up Coming", "Pre-Order", "Out of Stock"]
-                    )
-                    if status_tag is not None:
-                        completed = True
+                print(f"Gathering page: {page_count}")
+
+                items = list_soup.select("#product-container > div")
+                if len(items) > 0:
+                    for item in items:
+                        status_tag = item.find(
+                            "span", string=["Up Coming", "Pre-Order", "Out of Stock"]
+                        )
+                        if status_tag is not None:
+                            completed = True
+                            break
+
+                        a_tag = item.select_one("a")
+
+                        if a_tag and a_tag.has_attr("href"):
+                            href = a_tag["href"]
+                            item_page_links.append(href)
+
+                    if completed:
+                        print(
+                            f"Gathered all in-stock items (page {page_count}). Breaking loop"
+                        )
                         break
 
-                    a_tag = item.select_one("a")
-
-                    if a_tag and a_tag.has_attr("href"):
-                        href = a_tag["href"]
-                        item_page_links.append(href)
-
-                if completed:
-                    print(
-                        f"Gathered all in-stock items (page {page_count}). Breaking loop"
-                    )
+                    page_count += 1
+                else:
+                    print(f"Page {page_count} is empty. Breaking loop")
                     break
+            except Exception as e:
+                print("Error gathering laptop list", e)
 
-                page_count += 1
-            else:
-                print(f"Page {page_count} is empty. Breaking loop")
-                break
-        except Exception as e:
-            print("Error gathering laptop list", e)
+    techland_properties_map = {
+        "cpu": "Processor",
+        "ram": "Memory Size",
+        "storage": "Storage",
+        "gpu": "GPU Chipset",
+        "gpu_memory": "GPU Memory Size",
+        "screen_size": "Screen Size",
+        "resolution": "Resolution",
+        "refresh_rate": "Refresh Rate",
+        "battery_capacity": "Battery capacity",
+    }
 
+    current_models = pd.read_csv(data_dir / "models.csv")
+    current_ids = set(current_models["id"].dropna())
 
-techland_properties_map = {
-    "cpu": "Processor",
-    "ram": "Memory Size",
-    "storage": "Storage",
-    "gpu": "GPU Chipset",
-    "gpu_memory": "GPU Memory Size",
-    "screen_size": "Screen Size",
-    "resolution": "Resolution",
-    "refresh_rate": "Refresh Rate",
-    "battery_capacity": "Battery capacity",
-}
+    item_data_list = []
 
-
-current_models = pd.read_csv(data_dir / "models.csv")
-current_ids = set(current_models["id"].dropna())
-
-
-item_data_list = []
-
-with requests.Session() as session:
-    for idx, item_link in enumerate(item_page_links):
-        item_data = {}
-
-        try:
-            print(f"Gathering data for item {idx + 1} of {len(item_page_links)}")
-            session.headers.update(headers)
-            session.get(site_url, timeout=15)
-
+    with requests.Session() as session:
+        for idx, item_link in enumerate(item_page_links):
             item_data = {}
 
-            item_res = session.get(item_link)
-            item_soup = BeautifulSoup(item_res.text, "html.parser")
+            try:
+                print(f"Gathering data for item {idx + 1} of {len(item_page_links)}")
+                session.headers.update(headers)
+                session.get(site_url, timeout=15)
 
-            price_tag = item_soup.select_one(".pdp-price-value")
-            if price_tag and price_tag.text:
-                item_data["Price"] = price_tag.text
-            else:
-                item_data["Price"] = "unknown"
+                item_data = {}
 
-            image_tag = item_soup.select_one("#main-image")
-            item_data["image_link"] = image_tag.get("src")
+                item_res = session.get(item_link)
+                item_soup = BeautifulSoup(item_res.text, "html.parser")
 
-            brand_pattern = re.compile(r"brand", flags=re.IGNORECASE)
-            model_pattern = re.compile(r"model", flags=re.IGNORECASE)
-            brand_tag = None
-            model_tag = None
-            for span in item_soup.select(".pdp-meta-chip span"):
-                if span.get_text(strip=True) and model_pattern.search(span.get_text()):
-                    model_tag = span.find_next_sibling()
+                price_tag = item_soup.select_one(".pdp-price-value")
+                if price_tag and price_tag.text:
+                    item_data["Price"] = price_tag.text
+                else:
+                    item_data["Price"] = "unknown"
 
-                if span.get_text(strip=True) and brand_pattern.search(span.get_text()):
-                    brand_tag = span.find_next_sibling()
+                image_tag = item_soup.select_one("#main-image")
+                item_data["image_link"] = image_tag.get("src")
 
-            if brand_tag:
-                item_data["Brand"] = brand_tag.text.strip().lower()
-            else:
-                item_data["Brand"] = "unknown"
+                brand_pattern = re.compile(r"brand", flags=re.IGNORECASE)
+                model_pattern = re.compile(r"model", flags=re.IGNORECASE)
+                brand_tag = None
+                model_tag = None
+                for span in item_soup.select(".pdp-meta-chip span"):
+                    if span.get_text(strip=True) and model_pattern.search(
+                        span.get_text()
+                    ):
+                        model_tag = span.find_next_sibling()
 
-            if model_tag:
-                item_data["Model"] = extract_model_from_text(model_tag.text.strip())
-            else:
-                item_data["Model"] = "unknown"
+                    if span.get_text(strip=True) and brand_pattern.search(
+                        span.get_text()
+                    ):
+                        brand_tag = span.find_next_sibling()
 
-            spec_labels = item_soup.select(".pdp-spec-label")
-            spec_values = item_soup.select(".pdp-spec-value")
+                if brand_tag:
+                    item_data["Brand"] = brand_tag.text.strip().lower()
+                else:
+                    item_data["Brand"] = "unknown"
 
-            for idx, _ in enumerate(spec_labels):
-                item_data[spec_labels[idx].text] = spec_values[idx].text
+                if model_tag:
+                    item_data["Model"] = extract_model_from_text(model_tag.text.strip())
+                else:
+                    item_data["Model"] = "unknown"
 
-            clean_item_data = cleanup_data(
-                item_data, item_link, techland_properties_map
-            )
-            item_data_list.append(clean_item_data)
+                spec_labels = item_soup.select(".pdp-spec-label")
+                spec_values = item_soup.select(".pdp-spec-value")
 
-            if clean_item_data["id"] not in current_ids:
-                model_data = {
-                    k: v
-                    for k, v in clean_item_data.items()
-                    if k in current_models.columns
-                }
-                current_models.loc[len(current_models)] = model_data
+                for idx, _ in enumerate(spec_labels):
+                    item_data[spec_labels[idx].text] = spec_values[idx].text
 
-        except Exception as e:
-            print("Error gathering laptop list", e)
+                clean_item_data = cleanup_data(
+                    item_data, item_link, techland_properties_map
+                )
+                item_data_list.append(clean_item_data)
 
-current_models.to_csv(data_dir / "models.csv", index=False)
+                if clean_item_data["id"] not in current_ids:
+                    model_data = {
+                        k: v
+                        for k, v in clean_item_data.items()
+                        if k in current_models.columns
+                    }
+                    current_models.loc[len(current_models)] = model_data
 
-data_df = pd.DataFrame(item_data_list)
-data_df = data_df.replace(r"^\s*$", np.nan, regex=True).fillna("unknown")
+            except Exception as e:
+                print("Error gathering laptop list", e)
 
-data_df.to_csv(data_dir / "retailers/techland.csv", index=False)
+    current_models.to_csv(data_dir / "models.csv", index=False)
 
-print("Finished gathering Techland data")
+    data_df = pd.DataFrame(item_data_list)
+    data_df = data_df.replace(r"^\s*$", np.nan, regex=True).fillna("unknown")
+
+    data_df.to_csv(data_dir / "retailers/techland.csv", index=False)
+
+    print("Finished gathering Techland data")
+
+
+if __name__ == "__main__":
+    run()
