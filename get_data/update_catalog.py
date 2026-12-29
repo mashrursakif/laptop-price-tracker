@@ -3,7 +3,7 @@ from pathlib import Path
 from datetime import datetime
 
 
-def run():
+def main():
     print("Updating catalog")
 
     data_dir = Path(__file__).resolve().parent.parent / "data"
@@ -70,4 +70,4 @@ def run():
 
 
 if __name__ == "__main__":
-    run()
+    main()

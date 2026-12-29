@@ -7,7 +7,7 @@ from pathlib import Path
 from laptop_price_tracker.helpers import *
 
 
-def run():
+def main():
     print("gathering StarTech data")
 
     data_dir = Path(__file__).resolve().parent.parent / "data"
@@ -132,4 +132,4 @@ def run():
 
 
 if __name__ == "__main__":
-    run()
+    main()
