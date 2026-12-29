@@ -6,6 +6,8 @@ import re
 from pathlib import Path
 from laptop_price_tracker.helpers import *
 
+print("gathering StarTech data")
+
 data_dir = Path(__file__).resolve().parent.parent / "data"
 data_dir.mkdir(parents=True, exist_ok=True)
 
@@ -72,7 +74,7 @@ for idx, item_link in enumerate(item_page_links):
         if price_new_tag and price_new_tag.text:
             item_data["Price"] = price_new_tag.text
         else:
-            price_tag = item_soup.select_one(".price")
+            price_tag = item_soup.select_one(".product-price-options .price")
             if price_tag and price_tag.text:
                 item_data["Price"] = price_tag.text
             else:
@@ -121,3 +123,5 @@ data_df = pd.DataFrame(item_data_list)
 data_df = data_df.replace(r"^\s*$", np.nan, regex=True).fillna("unknown")
 
 data_df.to_csv(data_dir / "retailers/startech.csv", index=False)
+
+print("Finished gathering StarTech data")

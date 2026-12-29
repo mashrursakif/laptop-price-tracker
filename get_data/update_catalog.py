@@ -5,7 +5,6 @@ from datetime import datetime
 data_dir = Path(__file__).resolve().parent.parent / "data"
 data_dir.mkdir(parents=True, exist_ok=True)
 
-
 current_stock_cols = [
     "id",
     "retailer_name",

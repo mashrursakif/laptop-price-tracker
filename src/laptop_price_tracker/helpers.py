@@ -128,11 +128,30 @@ def cleanup_cpu(text):
 
 
 def parse_memory(text):
-    memory_stripped = re.sub(r"\(.*?\)", "", text).strip()
+    memory_stripped = re.sub(r"\(.*?\)", "", text).strip().lower()
+    end_idx = -1
+    for unit in ["mb", "gb", "tb"]:
+        end_idx = memory_stripped.find(unit)
+        if end_idx > -1:
+            break
+
+    start_idx = end_idx
+    # Ignore space before unit
+    if memory_stripped[end_idx - 1] == " ":
+        start_idx -= 1
+
+    while start_idx >= 0:
+        # Wait til next empty space
+        if memory_stripped[start_idx - 1] == " " or start_idx == 0:
+            break
+        start_idx -= 1
+
+    if start_idx > -1 and end_idx > -1:
+        memory_stripped = memory_stripped[start_idx:end_idx]
+
     memory_amount = re.sub(r"\D", "", memory_stripped)
 
     for sym in ["*", "x", "+"]:
-
         sym_idx = memory_stripped.find(sym)
         if sym_idx == -1:
             continue

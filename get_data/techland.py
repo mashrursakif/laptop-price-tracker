@@ -10,6 +10,8 @@ from laptop_price_tracker.helpers import *
 data_dir = Path(__file__).resolve().parent.parent / "data"
 data_dir.mkdir(parents=True, exist_ok=True)
 
+print("gathering Techland data")
+
 item_page_links = []
 
 limit = 100
@@ -164,3 +166,5 @@ data_df = pd.DataFrame(item_data_list)
 data_df = data_df.replace(r"^\s*$", np.nan, regex=True).fillna("unknown")
 
 data_df.to_csv(data_dir / "retailers/techland.csv", index=False)
+
+print("Finished gathering Techland data")
